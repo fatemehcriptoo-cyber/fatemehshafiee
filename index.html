@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fatemeh Shafiei | Personal Website</title>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --purple: #8065a8;
+  --light: #f4eff7;
+  --cream: #fcfaf8;
+  --text: #37313d;
+  --muted: #89818d;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Vazirmatn', sans-serif;
+  background: var(--cream);
+  color: var(--text);
+  line-height: 2;
+}
+
+.container {
+  width: 88%;
+  max-width: 1050px;
+  margin: auto;
+}
+
+.english {
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: var(--purple);
+  font-weight: 600;
+}
+
+
+.hero {
+  min-height: 650px;
+  display: flex;
+  align-items: center;
+  background: var(--light);
+  padding: 65px 0;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.2fr .8fr;
+  align-items: center;
+  gap: 65px;
+}
+
+.hero h1 {
+  font-size: 45px;
+  line-height: 1.7;
+  margin: 15px 0;
+  font-weight: 700;
+}
+
+.hero h1 span {
+  color: var(--purple);
+}
+
+.hero p {
+  color: var(--muted);
+  font-size: 15px;
+  max-width: 550px;
+  margin-bottom: 25px;
+}
+
+.hero-links a {
+  display: inline-block;
+  color: white;
+  background: var(--purple);
+  padding: 9px 22px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-size: 13px;
+  transition: .3s;
+}
+
+.hero-links a:hover {
+  background: #624784;
+}
+
+.avatar {
+  width: 290px;
+  height: 350px;
+  margin: auto;
+  background: linear-gradient(150deg,#d9c9e6,#9d83b6);
+  border-radius: 48% 48% 18% 18%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 20px 50px #8065a833;
+  position: relative;
+}
+
+.hero-grid {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero-grid > div:first-child {
+  width: 100%;
+  max-width: 750px;
+}
+
+.hero p {
+  margin: 0 auto 25px;
+}
+
+
+section.content {
+  padding: 85px 0;
+}
+
+.heading {
+  margin-bottom: 35px;
+}
+
+.heading h2 {
+  font-size: 29px;
+  margin-top: 8px;
+}
+
+.heading p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+
+.about {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+}
+
+.about-text {
+  font-size: 14px;
+  color: #77707d;
+  text-align: justify;
+}
+
+.info {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.info-item {
+  background: var(--light);
+  padding: 17px;
+  border-radius: 13px;
+  font-size: 13px;
+}
+
+.info-item strong {
+  display: block;
+  color: var(--purple);
+  font-size: 14px;
+}
+
+
+.interest-section {
+  background: #f7f3f8;
+}
+
+.interests {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+}
+
+.interest {
+  background: white;
+  padding: 25px;
+  border-radius: 17px;
+  border: 1px solid #eee8f0;
+  transition: .3s;
+}
+
+.interest:hover {
+  transform: translateY(-5px);
+}
+
+.interest .symbol {
+  font-size: 27px;
+  color: var(--purple);
+}
+
+.interest h3 {
+  font-size: 17px;
+  margin: 8px 0;
+}
+
+.interest p {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+
+.skills {
+  max-width: 750px;
+}
+
+.skill {
+  margin-bottom: 23px;
+}
+
+.skill-title {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.bar {
+  height: 7px;
+  background: #eee8f0;
+  border-radius: 20px;
+  overflow: hidden;
+  direction: ltr;
+}
+
+.bar span {
+  display: block;
+  height: 100%;
+  background: var(--purple);
+  border-radius: 20px;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 25px;
+}
+
+.tags span {
+  background: var(--light);
+  color: var(--purple);
+  padding: 6px 15px;
+  border-radius: 25px;
+  font-size: 12px;
+}
+
+.quote {
+  background: var(--light);
+  padding: 65px 25px;
+  text-align: center;
+}
+
+.quote h2 {
+  font-size: 25px;
+  margin: 15px 0;
+}
+
+.quote p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+
+.contact {
+  text-align: center;
+  padding: 75px 0;
+}
+.contact h2 {
+  font-size: 28px;
+  margin: 12px 0;
+}
+
+.contact p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.contact a {
+  color: var(--purple);
+  display: inline-block;
+  margin: 10px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  background: var(--light);
+  color: var(--muted);
+  font-size: 12px;
+}
+
+
+@media(max-width:750px) {
+  .hero-grid,
+  .about {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .hero h1 { font-size: 32px; }
+
+  .hero p { margin-right: auto; margin-left: auto; }
+
+  .avatar {
+    width: 230px;
+    height: 270px;
+  }
+
+  .interests {
+    grid-template-columns: 1fr;
+  }
+
+  .heading { text-align: center; }
+
+  .about-text { text-align: right; }
+
+  .info { text-align: right; }
+
+  section.content { padding: 60px 0; }
+}
+</style>
+</head>
+
+<body>
+
+
+<section class="hero">
+<div class="container hero-grid">
+
+<div>
+<div class="english">WELCOME TO MY LITTLE WORLD</div>
+
+<h1>
+سلام، من <span>فاطمه شفیعی</span> هستم!
+</h1>
+
+<p>
+دانشجوی مهندسی کامپیوتر؛
+اینجا گوشه‌ای از دنیای من است،
+جایی برای آشنایی با علایق، مسیر یادگیری
+و چیزهایی که به من انگیزه می‌دهند.
+</p>
+
+<div class="hero-links">
+<a href="#about">بیشتر درباره من ←</a>
+</div>
+
+</section>
+
+
+<section class="content" id="about">
+<div class="container">
+
+<div class="heading">
+<div class="english">A LITTLE INTRODUCTION</div>
+<h2>درباره من</h2>
+<p>چند خط برای آشنایی بیشتر با من</p>
+</div>
+
+<div class="about">
+
+<div class="about-text">
+<p>
+من فاطمه شفیعی هستم؛ دانشجوی مهندسی کامپیوتر
+و کسی که از یادگیری چیزهای تازه و کشف دنیای فناوری
+لذت می‌برد.
+</p>
+
+<br>
+
+<p>
+در کنار تحصیل، به طراحی و توسعه وب،
+برنامه‌نویسی و فناوری‌های هوشمند علاقه دارم.
+یادگیری پایتون و آشنایی بیشتر با هوش مصنوعی
+از مسیرهایی است که دوست دارم در آن‌ها پیشرفت کنم.
+</p>
+
+<br>
+
+<p>
+باور دارم هر مهارت جدید می‌تواند دریچه‌ای
+به فرصت‌های تازه باز کند.
+دوست دارم با تجربه و تلاش،
+مسیر حرفه‌ای خودم را بسازم.
+</p>
+</div>
+
+<div class="info">
+
+<div class="info-item">
+<strong>نام</strong>
+فاطمه شفیعی
+</div>
+
+<div class="info-item">
+<strong>رشته تحصیلی</strong>
+مهندسی کامپیوتر
+</div>
+<div class="info-item">
+  <strong>شماره دانشجویی</strong>
+  40118841054038
+</div>
+
+<div class="info-item">
+<strong>علاقه‌مندی</strong>
+طراحی وب
+</div>
+
+<div class="info-item">
+<strong>هدف</strong>
+یادگیری و پیشرفت
+</div>
+
+</div>
+
+</div>
+</div>
+</section>
+
+
+<section class="content interest-section">
+<div class="container">
+
+<div class="heading">
+<div class="english">THINGS I LOVE</div>
+<h2>چیزهایی که دوست دارم</h2>
+<p>علاقه‌هایی که مسیر یادگیری من را جذاب‌تر می‌کنند</p>
+</div>
+
+<div class="interests">
+
+<div class="interest">
+<div class="symbol">⌘</div>
+<h3>برنامه‌نویسی</h3>
+<p>
+ساختن ایده‌های جدید و تبدیل مسئله‌ها
+به راه‌حل‌های کاربردی برای من جذاب است.
+</p>
+</div>
+
+<div class="interest">
+<div class="symbol">✧</div>
+<h3>هوش مصنوعی</h3>
+<p>
+دنیای فناوری‌های هوشمند و توانایی آن‌ها
+در ایجاد تجربه‌های تازه برایم جالب است.
+</p>
+</div>
+
+<div class="interest">
+<div class="symbol">♡</div>
+<h3>طراحی وب</h3>
+<p>
+ترکیب خلاقیت و برنامه‌نویسی
+برای ساخت صفحات زیبا و کاربردی را دوست دارم.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<section class="content">
+<div class="container">
+
+<div class="heading">
+<div class="english">MY SKILLS</div>
+<h2>مهارت‌های من</h2>
+<p>مهارت‌هایی که در مسیر یادگیری و توسعه آن‌ها هستم</p>
+</div>
+
+<div class="skills">
+
+<div class="skill">
+<div class="skill-title">
+<span>HTML</span>
+<span>۸۲٪</span>
+</div>
+<div class="bar"><span style="width:82%"></span></div>
+</div>
+
+<div class="skill">
+<div class="skill-title">
+<span>CSS</span>
+<span>۷۶٪</span>
+</div>
+<div class="bar"><span style="width:76%"></span></div>
+</div>
+
+<div class="skill">
+<div class="skill-title">
+<span>Python</span>
+<span>۶۸٪</span>
+</div>
+<div class="bar"><span style="width:68%"></span></div>
+</div>
+
+<div class="skill">
+<div class="skill-title">
+<span>Git & GitHub</span>
+<span>۵۸٪</span>
+</div>
+<div class="bar"><span style="width:58%"></span></div>
+</div>
+<div class="tags">
+<span>طراحی وب</span>
+<span>Photoshop</span>
+<span>Microsoft Office</span>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<section class="quote">
+<div class="english">MY LITTLE PHILOSOPHY</div>
+<h2>«هر روز، فرصتی برای یادگیری و رشد است.»</h2>
+<p>
+می‌خواهم با کنجکاوی تجربه کنم،
+با انگیزه یاد بگیرم و قدم‌به‌قدم به اهدافم نزدیک‌تر شوم.
+</p>
+</section>
+
+
+<section class="contact">
+<div class="english">SAY HELLO</div>
+<h2>در ارتباط باشیم ♡</h2>
+<p>خوشحال می‌شوم درباره ایده‌ها و فرصت‌های همکاری گفت‌وگو کنیم.</p>
+
+<a href="mailto:Fatemehcriptoo@gmail.com">
+✉ Fatemehcriptoo@gmail.com
+</a>
+
+<br>
+
+<a href="tel:09043084415">
+☎ 09043084415
+</a>
+</section>
+
+<footer>
+ساخته شده با علاقه ♡ توسط فاطمه شفیعی
+<br>
+© 2026 Fatemeh Shafiei
+</footer>
+
+</body>
+</html>
